@@ -3,16 +3,16 @@
 <!--StartFragment--><html><head></head><body><h1>📚 Enhanced RAG PDF Chat - Complete Documentation</h1>
 <h2>Table of Contents</h2>
 <ol>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#-getting-started">🚀 Getting Started</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#%EF%B8%8F-architecture-overview">🏗️ Architecture Overview</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#-api-reference">📋 API Reference</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#-configuration-guide">🔧 Configuration Guide</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#-user-guide">📖 User Guide</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#%EF%B8%8F-developer-guide">🛠️ Developer Guide</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#-deployment-guide">🚀 Deployment Guide</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#-troubleshooting">❓ Troubleshooting</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#-contributing">🤝 Contributing</a></li>
-<li><a href="https://claude.ai/chat/0119975a-7208-460c-9767-eec0d926aeca#-changelog">📄 Changelog</a></li>
+<li><a href="Getting-Started">🚀 Getting Started</a></li>
+<li><a href="Architecture-Overview">🏗️ Architecture Overview</a></li>
+<li><a href="API-Reference">📋 API Reference</a></li>
+<li><a href="Configuration-Guide">🔧 Configuration Guide</a></li>
+<li><a href="User-Guide">📖 User Guide</a></li>
+<li><a href="Developer-Guide">🛠️ Developer Guide</a></li>
+<li><a href="Deployment-Guide">🚀 Deployment Guide</a></li>
+<li><a href="Troubleshooting">❓ Troubleshooting</a></li>
+<li><a href="Contributing">🤝 Contributing</a></li>
+<li><a href="Changelog">📄 Changelog</a></li>
 </ol>
 <hr>
 <h1>🚀 Getting Started</h1>
