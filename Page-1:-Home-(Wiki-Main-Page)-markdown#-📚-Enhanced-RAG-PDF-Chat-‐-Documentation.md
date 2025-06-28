@@ -1,6 +1,3 @@
-Page 1: Home (Wiki Main Page)
-markdown# 📚 Enhanced RAG PDF Chat - Documentation
-
 Welcome to the comprehensive documentation for Enhanced RAG PDF Chat, a sophisticated document intelligence application powered by LangChain and advanced AI.
 
 ## 🌟 What is Enhanced RAG PDF Chat?
