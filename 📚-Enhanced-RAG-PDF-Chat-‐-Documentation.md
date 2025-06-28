@@ -3,16 +3,16 @@
 <!--StartFragment--><html><head></head><body><h1>📚 Enhanced RAG PDF Chat - Complete Documentation</h1>
 <h2>Table of Contents</h2>
 <ol>
-<li><a href="Getting-Started">🚀 Getting Started</a></li>
-<li><a href="Architecture-Overview">🏗️ Architecture Overview</a></li>
-<li><a href="API-Reference">📋 API Reference</a></li>
-<li><a href="Configuration-Guide">🔧 Configuration Guide</a></li>
-<li><a href="User-Guide">📖 User Guide</a></li>
-<li><a href="Developer-Guide">🛠️ Developer Guide</a></li>
-<li><a href="Deployment-Guide">🚀 Deployment Guide</a></li>
-<li><a href="Troubleshooting">❓ Troubleshooting</a></li>
-<li><a href="Contributing">🤝 Contributing</a></li>
-<li><a href="Changelog">📄 Changelog</a></li>
+<li><a href="#-getting-started">🚀 Getting Started</a></li>
+<li><a href="#️-architecture-overview">🏗️ Architecture Overview</a></li>
+<li><a href="#-api-reference">📋 API Reference</a></li>
+<li><a href="#-configuration-guide">🔧 Configuration Guide</a></li>
+<li><a href="#-user-guide">📖 User Guide</a></li>
+<li><a href="#️-developer-guide">🛠️ Developer Guide</a></li>
+<li><a href="#-deployment-guide">🚀 Deployment Guide</a></li>
+<li><a href="#-troubleshooting">❓ Troubleshooting</a></li>
+<li><a href="#-contributing">🤝 Contributing</a></li>
+<li><a href="#-changelog">📄 Changelog</a></li>
 </ol>
 <hr>
 <h1>🚀 Getting Started</h1>
